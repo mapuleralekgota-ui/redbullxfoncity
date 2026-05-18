@@ -1,0 +1,1046 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>RedBullxFonCity | Partnership Pitch</title>
+  <style>
+    @import url("https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;600;700;800;900&display=swap");
+
+    :root {
+      --navy: #06112b;
+      --navy-2: #091a44;
+      --red: #e11d2e;
+      --red-2: #ff2f46;
+      --gold: #ffc845;
+      --cream: #fff4df;
+      --ice: #dff7ff;
+      --cyan: #12d8ff;
+      --muted: rgba(255, 244, 223, .72);
+      --line: rgba(255, 255, 255, .18);
+      --shadow: 0 30px 80px rgba(0, 0, 0, .34);
+      --sans: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      --display: "Bebas Neue", Impact, "Arial Narrow", "Arial Black", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      color: var(--cream);
+      font-family: var(--sans);
+      background:
+        radial-gradient(circle at 85% 8%, rgba(255, 200, 69, .25), transparent 24rem),
+        radial-gradient(circle at 18% 28%, rgba(225, 29, 46, .28), transparent 30rem),
+        linear-gradient(145deg, #020716 0%, var(--navy) 42%, #050816 100%);
+      overflow-x: hidden;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: .25;
+      background-image:
+        linear-gradient(115deg, rgba(255,255,255,.08) 0 1px, transparent 1px 16px),
+        radial-gradient(circle at 50% 0%, rgba(255,255,255,.18), transparent 31rem);
+      mix-blend-mode: screen;
+      z-index: 0;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    .nav {
+      position: fixed;
+      z-index: 20;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 72px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 28px;
+      background: linear-gradient(to bottom, rgba(3, 7, 20, .78), rgba(3, 7, 20, 0));
+      backdrop-filter: blur(10px);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 900;
+      letter-spacing: -.03em;
+    }
+
+    .mark {
+      width: 27px;
+      height: 27px;
+      border-radius: 50%;
+      background:
+        linear-gradient(90deg, var(--red) 0 45%, transparent 45% 55%, var(--gold) 55%),
+        radial-gradient(circle, #fff 0 25%, transparent 26%);
+      box-shadow: 0 0 24px rgba(255, 200, 69, .4);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 18px;
+      align-items: center;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      color: rgba(255, 244, 223, .7);
+    }
+
+    .nav-links a:hover { color: var(--gold); }
+
+    .menu-dot {
+      display: none;
+      width: 42px;
+      height: 42px;
+      border-radius: 999px;
+      place-items: center;
+      background: rgba(255,255,255,.1);
+      color: var(--cream);
+      border: 1px solid var(--line);
+    }
+
+    .section {
+      position: relative;
+      z-index: 1;
+      min-height: 100vh;
+      padding: 104px 6vw 76px;
+      display: flex;
+      align-items: center;
+      isolation: isolate;
+      border-bottom: 1px solid rgba(255,255,255,.08);
+    }
+
+    .section::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+      background:
+        radial-gradient(circle at var(--x, 78%) var(--y, 24%), rgba(18, 216, 255, .16), transparent 21rem),
+        linear-gradient(135deg, rgba(255,255,255,.06), transparent 38%);
+      opacity: .9;
+    }
+
+    .section.red {
+      background:
+        radial-gradient(circle at 70% 30%, rgba(255, 200, 69, .25), transparent 27rem),
+        linear-gradient(135deg, #d51225 0%, #7a0613 56%, #050816 100%);
+    }
+
+    .section.gold {
+      background:
+        radial-gradient(circle at 78% 18%, rgba(225, 29, 46, .24), transparent 25rem),
+        linear-gradient(135deg, #f0a313 0%, #a66b08 46%, #06112b 100%);
+      color: #07122d;
+    }
+
+    .section.gold .eyebrow,
+    .section.gold .small,
+    .section.gold .lead,
+    .section.gold .mini,
+    .section.gold .caption { color: rgba(7, 18, 45, .78); }
+    .section.gold .card,
+    .section.gold .stat,
+    .section.gold .pill,
+    .section.gold .panel {
+      background: rgba(255, 244, 223, .72);
+      border-color: rgba(7, 18, 45, .18);
+      color: #07122d;
+      box-shadow: 0 24px 60px rgba(7, 18, 45, .18);
+    }
+
+    .section.gold .panel p,
+    .section.gold .card p {
+      color: rgba(7, 18, 45, .72);
+    }
+
+    .section.black {
+      background:
+        radial-gradient(circle at 25% 20%, rgba(225, 29, 46, .24), transparent 25rem),
+        radial-gradient(circle at 80% 60%, rgba(18, 216, 255, .13), transparent 24rem),
+        linear-gradient(150deg, #02040b 0%, #071535 100%);
+    }
+
+    .section.lightburst::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: repeating-conic-gradient(from 0deg at 74% 18%, rgba(255,255,255,.11) 0deg 4deg, transparent 4deg 12deg);
+      opacity: .22;
+      z-index: -1;
+      mask-image: radial-gradient(circle at 74% 18%, black, transparent 58%);
+    }
+
+    .wrap {
+      width: min(1180px, 100%);
+      margin: 0 auto;
+    }
+
+    .hero {
+      min-height: 100vh;
+      padding-top: 90px;
+      background:
+        linear-gradient(rgba(6, 17, 43, .34), rgba(6, 17, 43, .7)),
+        radial-gradient(circle at 70% 35%, rgba(255, 200, 69, .3), transparent 26rem),
+        radial-gradient(circle at 25% 70%, rgba(225, 29, 46, .35), transparent 31rem),
+        linear-gradient(135deg, #081a43 0%, #0d1020 42%, #c51022 100%);
+    }
+
+    .kicker {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 34px;
+      text-transform: uppercase;
+      letter-spacing: .18em;
+      font-weight: 800;
+      font-size: 13px;
+      color: rgba(255, 244, 223, .86);
+    }
+
+    .spark {
+      width: 18px;
+      height: 18px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 0 8px rgba(255, 200, 69, .12), 0 0 32px rgba(255, 200, 69, .8);
+    }
+
+    h1, h2, h3, p { margin: 0; }
+
+    h1 {
+      max-width: 980px;
+      font-family: var(--display);
+      font-size: clamp(62px, 11vw, 154px);
+      line-height: .82;
+      letter-spacing: .005em;
+      font-weight: 400;
+      text-wrap: balance;
+      text-transform: uppercase;
+    }
+
+    h1 span, h2 span, .accent { color: var(--gold); }
+    h1 .red-word { color: var(--red-2); text-shadow: 0 0 24px rgba(225, 29, 46, .34); }
+
+    h2 {
+      max-width: 1040px;
+      font-family: var(--display);
+      font-size: clamp(44px, 8vw, 112px);
+      line-height: .84;
+      letter-spacing: .006em;
+      font-weight: 400;
+      text-wrap: balance;
+      text-transform: uppercase;
+    }
+
+    h3 {
+      font-size: clamp(21px, 2.5vw, 32px);
+      line-height: 1.05;
+      letter-spacing: -.04em;
+    }
+
+    .subline {
+      margin-top: 34px;
+      max-width: 720px;
+      font-family: var(--display);
+      font-size: clamp(24px, 3.4vw, 42px);
+      line-height: .96;
+      letter-spacing: .018em;
+      text-transform: uppercase;
+      color: rgba(255,244,223,.88);
+    }
+
+    .meta {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      margin-top: 24px;
+      color: rgba(255,244,223,.78);
+      font-size: 14px;
+    }
+
+    .chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 26px;
+    }
+
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      padding: 11px 18px;
+      background: rgba(255,255,255,.1);
+      color: rgba(255,244,223,.9);
+      font-size: 13px;
+      font-weight: 800;
+      backdrop-filter: blur(14px);
+    }
+
+    .eyebrow {
+      margin-bottom: 18px;
+      font-size: 13px;
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: .16em;
+      font-weight: 900;
+    }
+
+    .lead {
+      margin-top: 28px;
+      max-width: 810px;
+      font-size: clamp(22px, 2.7vw, 38px);
+      line-height: 1.12;
+      letter-spacing: -.035em;
+      color: rgba(255,244,223,.84);
+    }
+
+    .small {
+      max-width: 760px;
+      margin-top: 20px;
+      color: var(--muted);
+      font-size: 18px;
+      line-height: 1.55;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(12, 1fr);
+      gap: 24px;
+      margin-top: 46px;
+    }
+
+    .card, .stat, .panel {
+      border: 1px solid var(--line);
+      background: linear-gradient(145deg, rgba(255,255,255,.12), rgba(255,255,255,.045));
+      border-radius: 8px;
+      padding: 28px;
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(18px);
+    }
+
+    .card { grid-column: span 4; min-height: 230px; }
+    .wide { grid-column: span 6; }
+    .full { grid-column: 1 / -1; }
+    .two { grid-column: span 6; }
+    .three { grid-column: span 4; }
+
+    .num {
+      display: block;
+      margin-bottom: 22px;
+      color: var(--gold);
+      font-family: var(--display);
+      font-size: 48px;
+      line-height: .8;
+    }
+
+    .card p, .panel p {
+      margin-top: 14px;
+      color: var(--muted);
+      line-height: 1.5;
+      font-size: 16px;
+    }
+
+    .list {
+      display: grid;
+      gap: 12px;
+      margin: 24px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .list li {
+      position: relative;
+      padding-left: 22px;
+      color: rgba(255,244,223,.82);
+      line-height: 1.4;
+    }
+
+    .list li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: .62em;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 12px rgba(255, 200, 69, .6);
+    }
+
+    .gold .list li { color: rgba(7,18,45,.8); }
+    .gold .list li::before { background: var(--red); box-shadow: none; }
+
+    .split {
+      display: grid;
+      grid-template-columns: minmax(0, .95fr) minmax(320px, .72fr);
+      gap: 52px;
+      align-items: center;
+    }
+
+    .poster {
+      position: relative;
+      min-height: 610px;
+      overflow: hidden;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      background:
+        linear-gradient(rgba(4, 10, 30, .14), rgba(4, 10, 30, .62)),
+        radial-gradient(circle at 48% 22%, rgba(255, 200, 69, .42), transparent 15rem),
+        repeating-linear-gradient(100deg, transparent 0 28px, rgba(255,255,255,.05) 28px 30px),
+        linear-gradient(140deg, #0a1b45 0%, #d81629 56%, #060814 100%);
+    }
+
+    .poster::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background:
+        radial-gradient(ellipse at 50% 92%, rgba(255,244,223,.9) 0 1px, transparent 2px 6px),
+        linear-gradient(to top, rgba(0,0,0,.8), transparent 56%);
+      opacity: .52;
+    }
+
+    .poster::after {
+      content: "";
+      position: absolute;
+      inset: 12% 8% auto;
+      height: 42%;
+      background:
+        linear-gradient(90deg, transparent, rgba(255,255,255,.34), transparent),
+        repeating-conic-gradient(from 20deg at 50% 100%, rgba(18,216,255,.42) 0 5deg, transparent 5deg 12deg);
+      filter: blur(.2px);
+      opacity: .8;
+      transform: perspective(500px) rotateX(50deg);
+    }
+
+    .poster-text {
+      position: absolute;
+      left: 28px;
+      right: 28px;
+      bottom: 28px;
+      z-index: 2;
+    }
+
+    .poster-text strong {
+      display: block;
+      font-family: var(--display);
+      font-size: clamp(34px, 4vw, 58px);
+      line-height: .88;
+      letter-spacing: .01em;
+      text-transform: uppercase;
+    }
+
+    .poster-text span {
+      display: block;
+      margin-top: 16px;
+      color: rgba(255,244,223,.76);
+      text-transform: uppercase;
+      letter-spacing: .12em;
+      font-size: 12px;
+      font-weight: 800;
+    }
+
+    .timeline {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 44px;
+    }
+
+    .day {
+      min-height: 300px;
+      padding: 26px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background:
+        linear-gradient(to top, rgba(0,0,0,.55), transparent),
+        linear-gradient(145deg, rgba(255,255,255,.12), rgba(255,255,255,.04));
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .day b {
+      display: block;
+      color: var(--gold);
+      font-size: 13px;
+      letter-spacing: .16em;
+      text-transform: uppercase;
+    }
+
+    .day strong {
+      display: block;
+      margin-top: 10px;
+      font-family: var(--display);
+      font-size: 35px;
+      line-height: .9;
+      letter-spacing: .01em;
+      text-transform: uppercase;
+    }
+
+    .day span {
+      color: var(--muted);
+      line-height: 1.4;
+      font-size: 15px;
+    }
+
+    .stat {
+      grid-column: span 3;
+      min-height: 160px;
+    }
+
+    .stat strong {
+      display: block;
+      font-family: var(--display);
+      font-size: clamp(42px, 5vw, 76px);
+      line-height: .82;
+      letter-spacing: .01em;
+      color: var(--gold);
+    }
+
+    .stat span {
+      display: block;
+      margin-top: 12px;
+      color: var(--muted);
+      line-height: 1.35;
+    }
+
+    .quote {
+      margin-top: 42px;
+      max-width: 1020px;
+      font-family: var(--display);
+      font-size: clamp(34px, 5vw, 74px);
+      line-height: .9;
+      letter-spacing: .01em;
+      text-transform: uppercase;
+    }
+
+    .mode {
+      display: grid;
+      grid-template-columns: 1.2fr .8fr;
+      gap: 24px;
+      margin-top: 44px;
+    }
+
+    .mega {
+      min-height: 530px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 34px;
+      border-radius: 8px;
+      background:
+        linear-gradient(rgba(0,0,0,.16), rgba(0,0,0,.5)),
+        radial-gradient(circle at 20% 20%, rgba(255,200,69,.5), transparent 16rem),
+        radial-gradient(circle at 80% 70%, rgba(18,216,255,.28), transparent 16rem),
+        linear-gradient(135deg, #10245a, #e11d2e);
+      border: 1px solid var(--line);
+      box-shadow: var(--shadow);
+      color: var(--cream);
+    }
+
+    .mega strong {
+      font-family: var(--display);
+      font-size: clamp(46px, 7vw, 96px);
+      line-height: .84;
+      letter-spacing: .01em;
+      text-transform: uppercase;
+      text-shadow: 0 16px 45px rgba(0, 0, 0, .35);
+    }
+
+    .section.gold .mega .small {
+      color: rgba(255, 244, 223, .86);
+    }
+
+    .stack {
+      display: grid;
+      gap: 18px;
+    }
+
+    .switch {
+      margin-top: 40px;
+      padding: 34px;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background:
+        linear-gradient(90deg, rgba(225,29,46,.35), rgba(255,200,69,.18), rgba(18,216,255,.16)),
+        rgba(255,255,255,.08);
+      box-shadow: var(--shadow);
+    }
+
+    .switch h3 {
+      font-family: var(--display);
+      font-size: clamp(44px, 7vw, 92px);
+      color: var(--gold);
+      text-transform: uppercase;
+      letter-spacing: .01em;
+    }
+
+    .price {
+      display: inline-flex;
+      align-items: center;
+      margin-top: 18px;
+      padding: 9px 14px;
+      border-radius: 999px;
+      background: var(--gold);
+      color: #07122d;
+      font-weight: 900;
+      letter-spacing: -.02em;
+    }
+
+    .package {
+      min-height: 310px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .contact-line {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      justify-content: center;
+      margin-top: 34px;
+    }
+
+    .footer-cta {
+      text-align: center;
+      margin: 0 auto;
+    }
+
+    .footer-cta h2 {
+      margin: 0 auto;
+      font-size: clamp(54px, 9vw, 128px);
+    }
+
+    .footer-cta p {
+      margin: 34px auto 0;
+      max-width: 880px;
+      color: rgba(255,244,223,.82);
+      font-size: clamp(22px, 3vw, 36px);
+      line-height: 1.16;
+      letter-spacing: -.035em;
+    }
+
+    .caption {
+      margin-top: 28px;
+      color: rgba(255,244,223,.6);
+      text-transform: uppercase;
+      letter-spacing: .16em;
+      font-size: 12px;
+      font-weight: 900;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(34px) scale(.985);
+      transition: opacity .78s ease, transform .78s cubic-bezier(.2, .8, .2, 1);
+      transition-delay: var(--delay, 0ms);
+    }
+
+    .reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    .pop-item {
+      opacity: 0;
+      transform: translateY(24px) scale(.94);
+      transition:
+        opacity .65s ease,
+        transform .7s cubic-bezier(.18, .9, .2, 1.22);
+      transition-delay: var(--delay, 0ms);
+    }
+
+    .is-visible .pop-item,
+    .pop-item.is-visible {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+
+    .word {
+      display: inline-block;
+      opacity: 0;
+      transform: translateY(.55em) scale(.94);
+      filter: blur(6px);
+    }
+
+    .is-visible .word {
+      animation: word-pop .78s cubic-bezier(.2, .9, .22, 1.2) forwards;
+      animation-delay: calc(var(--word-index, 0) * 38ms + var(--delay, 0ms));
+    }
+
+    @keyframes word-pop {
+      0% { opacity: 0; transform: translateY(.55em) scale(.94); filter: blur(6px); }
+      65% { opacity: 1; transform: translateY(-.05em) scale(1.03); filter: blur(0); }
+      100% { opacity: 1; transform: translateY(0) scale(1); filter: blur(0); }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .reveal,
+      .pop-item,
+      .word {
+        opacity: 1;
+        transform: none;
+        filter: none;
+        transition: none;
+        animation: none;
+      }
+    }
+
+    @media (max-width: 980px) {
+      .nav-links { display: none; }
+      .menu-dot { display: grid; }
+      .section { padding: 92px 22px 60px; }
+      .split, .mode { grid-template-columns: 1fr; }
+      .poster { min-height: 430px; }
+      .timeline { grid-template-columns: repeat(2, 1fr); }
+      .card, .wide, .two, .three, .stat { grid-column: 1 / -1; }
+    }
+
+    @media (max-width: 640px) {
+      .nav { padding: 0 18px; }
+      .section { min-height: auto; }
+      .hero { min-height: 100vh; }
+      .timeline { grid-template-columns: 1fr; }
+      .day { min-height: 220px; }
+      .grid { gap: 16px; }
+      .card, .panel, .stat { padding: 22px; }
+      h1 { font-size: clamp(58px, 18vw, 84px); }
+      h2 { font-size: clamp(44px, 15vw, 74px); }
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav" aria-label="Pitch sections">
+    <a class="brand" href="#top"><span class="mark"></span><span>RedBullxFonCity</span></a>
+    <div class="nav-links">
+      <a href="#opportunity">Opportunity</a>
+      <a href="#why">Why Red Bull</a>
+      <a href="#experience">Experience</a>
+      <a href="#mode">Big Idea</a>
+      <a href="#sponsorship">Investment</a>
+      <a href="#roi">ROI</a>
+      <a href="#close">Close</a>
+    </div>
+    <div class="menu-dot">☰</div>
+  </nav>
+
+  <main>
+    <section class="section hero lightburst" id="top">
+      <div class="wrap">
+        <div class="kicker"><span class="spark"></span> Partnership Pitch</div>
+        <h1>Red Bull x<br>Sun City <span>Takeover</span> <span class="red-word">2026</span></h1>
+        <div class="chips">
+          <span class="pill">Powering the Energy</span>
+          <span class="pill">Culminating at FonCity</span>
+          <span class="pill">6-9 November 2026</span>
+        </div>
+        <p class="subline">Powering the energy. Culminating at FonCity.</p>
+        <div class="meta">
+          <span>Sun City Resort</span>
+          <span>Approx. 3,500 attendees</span>
+          <span>Presented by Impacta Agency</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section black" id="opportunity">
+      <div class="wrap">
+        <div class="split">
+          <div>
+            <p class="eyebrow">1. The Opportunity</p>
+            <h2>One immersive cultural weekend.</h2>
+            <p class="lead">Sun City Takeover has evolved into one of South Africa’s most anticipated destination lifestyle experiences.</p>
+            <p class="small">Hosted over four days at Sun City Resort, the event blends music, nightlife, fashion, wellness, travel, creator culture and premium social experiences into one high-demand cultural property.</p>
+            <p class="small">With the 2024 and 2025 editions selling out months in advance, Sun City Takeover continues to grow as a powerful platform for brands that want to live inside culture.</p>
+          </div>
+          <div class="poster" aria-label="Cinematic crowd poster">
+            <div class="poster-text">
+              <strong>Destination culture meets peak energy.</strong>
+              <span>Music / Nightlife / Travel / Creator Culture</span>
+            </div>
+          </div>
+        </div>
+        <div class="grid">
+          <div class="stat"><strong>3,500</strong><span>approximate attendees in 2026</span></div>
+          <div class="stat"><strong>23-45</strong><span>young professionals and social consumers</span></div>
+          <div class="stat"><strong>4</strong><span>days at Sun City Resort</span></div>
+          <div class="stat"><strong>2</strong><span>previous editions sold out months ahead</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section red lightburst" id="why">
+      <div class="wrap">
+        <p class="eyebrow">2. Why Red Bull?</p>
+        <h2>A new environment to dominate.</h2>
+        <p class="lead">Red Bull already exists at the intersection of movement, nightlife, music, creator culture and energy-driven experiences.</p>
+        <div class="quote">This is not about inserting Red Bull into culture. It is about giving Red Bull a new environment to dominate.</div>
+        <p class="small">From daytime movement to late-night crowd moments, the event naturally creates repeated opportunities for meaningful brand integration.</p>
+      </div>
+    </section>
+
+    <section class="section black" id="experience">
+      <div class="wrap">
+        <p class="eyebrow">3. The Takeover Experience</p>
+        <h2>Four days. Multiple energy peaks.</h2>
+        <div class="timeline">
+          <div class="day">
+            <div><b>Friday</b><strong>Golf Day + Day Clubs</strong></div>
+            <span>Arrival, social connection and premium daytime energy.</span>
+          </div>
+          <div class="day">
+            <div><b>Saturday</b><strong>Run Club, Padel, Beach Party + All White</strong></div>
+            <span>Movement, wellness, daytime heat and high-style nightlife.</span>
+          </div>
+          <div class="day">
+            <div><b>Sunday</b><strong>Day Clubs + FonCity Finale</strong></div>
+            <span>The emotional climax and biggest crowd-energy moment.</span>
+          </div>
+          <div class="day">
+            <div><b>Monday</b><strong>Majita Monday</strong></div>
+            <span>Recovery culture, final social touchpoints and recap value.</span>
+          </div>
+        </div>
+        <p class="small">This multi-format structure allows Red Bull to engage audiences across movement, nightlife, recovery, social interaction, creator content and experiential touchpoints.</p>
+      </div>
+    </section>
+
+    <section class="section gold" id="mode">
+      <div class="wrap">
+        <p class="eyebrow">4. The Big Idea</p>
+        <h2>Red Bull Energy Mode.</h2>
+        <p class="lead">Rather than existing as a traditional sponsor, Red Bull becomes the energy layer of the weekend.</p>
+        <div class="mode">
+          <div class="mega">
+            <strong>Functional. Visible. Memorable.</strong>
+            <p class="small">The goal is to create brand interaction that feels useful in the moment and powerful in the memory.</p>
+          </div>
+          <div class="stack">
+            <div class="panel"><h3>Energy Stations</h3><p>High-visibility product touchpoints across key resort and event zones.</p></div>
+            <div class="panel"><h3>Recharge Lounges</h3><p>Premium environments for recovery, social connection and creator capture.</p></div>
+            <div class="panel"><h3>Finale Moments</h3><p>Signature crowd-energy cues that build toward FonCity.</p></div>
+          </div>
+        </div>
+        <div class="chips">
+          <span class="pill">Movement Activations</span>
+          <span class="pill">Creator Content Zones</span>
+          <span class="pill">Recovery Moments</span>
+          <span class="pill">Beach Energy Integrations</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section black" id="movement">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">5. Run & Padel Club</p>
+          <h2>Movement, performance and premium lifestyle culture.</h2>
+          <p class="lead">The Run & Padel Club presents a natural integration point for Red Bull within the wellness and movement space.</p>
+        </div>
+        <div>
+          <ul class="list">
+            <li>Branded hydration stations</li>
+            <li>Energy recovery points</li>
+            <li>Warm-up activations</li>
+            <li>Creator participation</li>
+            <li>Branded wellness moments</li>
+            <li>Content capture opportunities</li>
+          </ul>
+          <p class="small">This positions Red Bull inside movement, performance and premium lifestyle culture.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section red" id="foncity">
+      <div class="wrap">
+        <p class="eyebrow">6. Valley of Waves + FonCity</p>
+        <h2>The weekend’s most visual and emotional environments.</h2>
+        <p class="lead">The Valley of Waves Beach Party and FonCity Finale provide two of the weekend’s most impactful spaces for Red Bull integration.</p>
+        <div class="grid">
+          <div class="card"><span class="num">01</span><h3>Energy Stations</h3><p>Natural product moments across high-dwell environments.</p></div>
+          <div class="card"><span class="num">02</span><h3>Creator Filming Platforms</h3><p>Designed angles for Reels, TikToks, recap films and audience content.</p></div>
+          <div class="card"><span class="num">03</span><h3>Branded Lounges</h3><p>Premium spaces that create visibility and comfort without disrupting the experience.</p></div>
+          <div class="card"><span class="num">04</span><h3>Crowd Interaction</h3><p>Moments that shift the audience from passive spectators to participants.</p></div>
+          <div class="card"><span class="num">05</span><h3>Nighttime Visuals</h3><p>Lighting, stage energy and visual takeovers built for memory and media.</p></div>
+          <div class="card"><span class="num">06</span><h3>High-Energy Transitions</h3><p>Programmed shifts between music, lighting and crowd movement.</p></div>
+        </div>
+        <div class="switch">
+          <p class="eyebrow">The Red Bull Switch</p>
+          <h3>One defining finale moment.</h3>
+          <ul class="list">
+            <li>Lighting transitions</li>
+            <li>DJ switchovers</li>
+            <li>CO2 bursts</li>
+            <li>Synchronized crowd moments</li>
+            <li>Visual takeovers</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section gold" id="digital">
+      <div class="wrap">
+        <p class="eyebrow">7. Digital & Content Value</p>
+        <h2>Long-tail value beyond physical event presence.</h2>
+        <p class="lead">Homecoming Events currently reaches 300K+ combined followers and 30K+ monthly website visits.</p>
+        <div class="grid">
+          <div class="card three"><h3>TikToks</h3><p>Fast, high-energy moments designed for platform-native sharing.</p></div>
+          <div class="card three"><h3>Reels</h3><p>Movement, beach energy, nightlife and finale moments in short-form edits.</p></div>
+          <div class="card three"><h3>Nightlife Photography</h3><p>Premium social proof and high-impact brand atmosphere.</p></div>
+          <div class="card three"><h3>Travel Content</h3><p>Destination storytelling before, during and after the weekend.</p></div>
+          <div class="card three"><h3>Creator-Led Storytelling</h3><p>Influential voices carrying the brand narrative organically.</p></div>
+          <div class="card three"><h3>Recap Films</h3><p>Campaign assets that extend the value of the activation.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section black" id="roi">
+      <div class="wrap">
+        <p class="eyebrow">8. Why This Partnership Works</p>
+        <h2>Built for relevance, repetition and recall.</h2>
+        <div class="grid">
+          <div class="panel two"><h3>Repeated Brand Exposure</h3><p>Red Bull appears across multiple event formats over four days rather than through a single isolated activation.</p></div>
+          <div class="panel two"><h3>Natural Product Relevance</h3><p>The event creates organic consumption moments across movement, travel, daytime energy, nightlife and recovery.</p></div>
+          <div class="panel two"><h3>Premium Consumer Access</h3><p>Direct access to socially active young professionals with strong lifestyle spending power.</p></div>
+          <div class="panel two"><h3>Content Value</h3><p>A visually rich environment built for creator amplification and social-first storytelling.</p></div>
+          <div class="panel full"><h3>Experiential Ownership</h3><p>Opportunity to own energy-led audience moments people emotionally connect to and remember.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section red" id="sponsorship">
+      <div class="wrap">
+        <p class="eyebrow">9. Sponsorship Opportunities</p>
+        <h2>Flexible brand footprint across the weekend.</h2>
+        <div class="grid">
+          <div class="card three package"><div><h3>Activation Sponsor</h3><p>Multi-location engagement and activation rights across the Sun City Takeover ecosystem, including sampling and audience interaction across resort properties.</p></div><span class="price">Investment: R800,000</span></div>
+          <div class="card three package"><div><h3>Run & Padel Club Naming Rights</h3><p>Exclusive naming rights and activation opportunities within the wellness and movement experience.</p></div><span class="price">Investment: R400,000</span></div>
+          <div class="card three package"><div><h3>Welcome Pack Sponsor</h3><p>Direct-to-hand product integration through attendee welcome packs upon arrival.</p></div><span class="price">Investment: R350,000</span></div>
+          <div class="card three package"><div><h3>Day Club Naming Rights</h3><p>Exclusive ownership and branding integration within one premium Day Club environment with high dwell-time exposure.</p></div><span class="price">Investment: R2,500,000</span></div>
+          <div class="card full"><h3>Activation + Day Club Presence</h3><p>Sponsorship elements may also be combined depending on strategic alignment and desired brand footprint across the weekend.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section black" id="impacta">
+      <div class="wrap split">
+        <div>
+          <p class="eyebrow">10. Why Impacta</p>
+          <h2>Culturally strong. Commercially clear.</h2>
+          <p class="lead">Impacta helps shape partnerships that feel native to the Sun City Takeover ecosystem while still delivering clear strategic value.</p>
+        </div>
+        <div>
+          <ul class="list">
+            <li>Experiential strategy</li>
+            <li>Premium audience engagement</li>
+            <li>Social-first experiences</li>
+            <li>Creator ecosystems</li>
+            <li>High-energy event integration</li>
+            <li>Culturally aligned storytelling</li>
+          </ul>
+          <p class="small">We understand how to create emotionally charged environments people want to be part of.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section red lightburst" id="close">
+      <div class="wrap footer-cta">
+        <p class="eyebrow">11. Closing</p>
+        <h2>Powering the energy of the weekend.</h2>
+        <p>Red Bull x Sun City Takeover 2026 is an opportunity to integrate into one of South Africa’s fastest-growing premium destination experiences through movement, nightlife, creator culture, experiential engagement, social storytelling and the FonCity finale.</p>
+        <div class="quote">Not through interruption. Through natural cultural alignment.</div>
+      </div>
+    </section>
+
+    <section class="section black lightburst" id="contact">
+      <div class="wrap footer-cta">
+        <p class="eyebrow">12. Contact</p>
+        <h2>Presented by <span>Impacta Agency.</span></h2>
+        <p>In collaboration with Homecoming Events.</p>
+        <div class="contact-line">
+          <span class="pill">Sun City Takeover 2026</span>
+          <span class="pill">6-9 November 2026</span>
+          <span class="pill">Sun City Resort</span>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script>
+    const animatedText = document.querySelectorAll("h1, h2, .quote, .mega strong, .footer-cta p");
+
+    function wrapWords(node) {
+      const walker = document.createTreeWalker(node, NodeFilter.SHOW_TEXT, {
+        acceptNode(textNode) {
+          return textNode.nodeValue.trim() ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT;
+        }
+      });
+
+      const textNodes = [];
+      while (walker.nextNode()) textNodes.push(walker.currentNode);
+
+      let index = 0;
+      textNodes.forEach((textNode) => {
+        const fragment = document.createDocumentFragment();
+        const parts = textNode.nodeValue.split(/(\s+)/);
+
+        parts.forEach((part) => {
+          if (!part.trim()) {
+            fragment.appendChild(document.createTextNode(part));
+            return;
+          }
+
+          const span = document.createElement("span");
+          span.className = "word";
+          span.style.setProperty("--word-index", index++);
+          span.textContent = part;
+          fragment.appendChild(span);
+        });
+
+        textNode.parentNode.replaceChild(fragment, textNode);
+      });
+    }
+
+    animatedText.forEach((element) => {
+      element.classList.add("reveal");
+      wrapWords(element);
+    });
+
+    document.querySelectorAll(".card, .stat, .panel, .day, .pill").forEach((element, index) => {
+      element.classList.add("pop-item");
+      element.style.setProperty("--delay", `${Math.min(index % 6, 5) * 70}ms`);
+    });
+
+    document.querySelectorAll(".eyebrow, .lead, .small, .poster, .switch, .mega").forEach((element, index) => {
+      element.classList.add("reveal");
+      element.style.setProperty("--delay", `${Math.min(index % 4, 3) * 85}ms`);
+    });
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.16, rootMargin: "0px 0px -8% 0px" });
+
+    document.querySelectorAll(".reveal, .pop-item").forEach((element) => observer.observe(element));
+  </script>
+</body>
+</html>
